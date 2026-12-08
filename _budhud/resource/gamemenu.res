@@ -20,17 +20,17 @@
     "bh_Favorite1"
     {
         "label"                                                     ""
-        "command"                                                   "engine connect 193.221.192.50:27015"
+        "command"                                                   "engine walkway"
         "OnlyAtMenu"                                                "0"
-        "tooltip"                                                   "UGC.TF | DUSTBOWL | EU+ | FAST"
+        "tooltip"                                                   "tr_walkway_rc2"
     }
 
     "bh_Favorite2"
     {
         "label"                                                     ""
-        "command"                                                   "engine walkway"
+        "command"                                                   "engine connect 193.221.192.50:27015"
         "OnlyAtMenu"                                                "0"
-        "tooltip"                                                   "tr_walkway_rc2"
+        "tooltip"                                                   "UGC.TF | DUSTBOWL | EU+ | FAST"
     }
 
     "bh_budhudTitle"
