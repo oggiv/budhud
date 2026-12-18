@@ -250,6 +250,9 @@
             "SubImage"
             {
                 "image"                                             "replay/thumbnails/menu_icons/chat"
+                "ypos"                                              "c-5"
+                "wide"                                              "15"
+                "tall"                                              "15"
             }
         }
 
