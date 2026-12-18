@@ -34,7 +34,7 @@
                 "ypos"                                              "12"
                 "wide"                                              "10"
                 "tall"                                              "10"
-                "image"                                             "replay/thumbnails/menu_icons/arrow_left"
+                "image"                                             "replay/thumbnails/menu_icons/arrow_right"
             }
         }
 
