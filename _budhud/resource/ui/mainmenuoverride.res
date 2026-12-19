@@ -651,12 +651,12 @@
         "ControlName"                                               "EditablePanel"
         "fieldname"                                                 "bh_Contracts"
         "xpos"                                                      "45"
-        "ypos"                                                      "0"
+        "ypos"                                                      "r-6969"
         "wide"                                                      "30"
         "tall"                                                      "30"
         "textAlignment"                                             "Center"
         "labelText"                                                 ""
-        "visible"                                                   "1"
+        "visible"                                                   "0"
 
         "SubButton"
         {
@@ -717,12 +717,12 @@
         "ControlName"                                               "EditablePanel"
         "fieldname"                                                 "bh_News"
         "xpos"                                                      "-15"
-        "ypos"                                                      "-1"
+        "ypos"                                                      "r-6969"
         "wide"                                                      "30"
         "tall"                                                      "30"
         "textAlignment"                                             "Center"
         "labelText"                                                 ""
-        "visible"                                                   "1"
+        "visible"                                                   "0"
 
         "SubButton"
         {
