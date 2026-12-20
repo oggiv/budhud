@@ -41,7 +41,7 @@
         "ControlName"                                               "Label"
         "fieldName"                                                 "bh_BelowTopPin"
         "xpos"                                                      "c0"
-        "ypos"                                                      "55"
+        "ypos"                                                      "89"
         "zpos"                                                      "0"
         "wide"                                                      "100"
         "tall"                                                      "0"
@@ -69,7 +69,7 @@
         "ControlName"                                               "Label"
         "fieldName"                                                 "bh_CenterPin"
         "xpos"                                                      "c-125"
-        "ypos"                                                      "164"
+        "ypos"                                                      "198"
         "zpos"                                                      "0"
         "wide"                                                      "250"
         "tall"                                                      "0"
@@ -83,7 +83,7 @@
         "ControlName"                                               "Label"
         "fieldName"                                                 "bh_BottomPin"
         "xpos"                                                      "c0"
-        "ypos"                                                      "r45"
+        "ypos"                                                      "r-6969"
         "zpos"                                                      "0"
         "wide"                                                      "100"
         "tall"                                                      "0"
@@ -958,7 +958,7 @@
         "ControlName"                                               "ImagePanel"
         "fieldName"                                                 "bh_BackgroundFooter"
         "xpos"                                                      "0"
-        "ypos"                                                      "420"
+        "ypos"                                                      "455"
         "zpos"                                                      "-52"       // XPBar zpos is -51/-52 and not changeable
         "wide"                                                      "f0"
         "tall"                                                      "61"
@@ -980,7 +980,7 @@
         "ControlName"                                               "EditablePanel"
         "fieldname"                                                 "bh_budhudTitle"
         "xpos"                                                      "125"
-        "ypos"                                                      "0"
+        "ypos"                                                      "15"
         "zpos"                                                      "1"
         "wide"                                                      "250"
         "tall"                                                      "35"
@@ -1035,7 +1035,7 @@
     "RankPanel"
     {
         "xpos"                                                      "0"
-        "ypos"                                                      "0"
+        "ypos"                                                      "34"
         "wide"                                                      "f0"
         "tall"                                                      "f0"
     }
@@ -1043,7 +1043,7 @@
     "RankModelPanel"
     {
         "xpos"                                                      "0"
-        "ypos"                                                      "0"
+        "ypos"                                                      "34"
         "wide"                                                      "f0"
         "tall"                                                      "f0"
     }
@@ -1051,7 +1051,7 @@
     "CycleRankTypeButton"
     {
         "xpos"                                                      "c32"
-        "ypos"                                                      "85"
+        "ypos"                                                      "115"
         "wide"                                                      "12"
         "tall"                                                      "12"
         "paintbackground"                                           "0"

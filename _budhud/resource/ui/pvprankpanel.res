@@ -166,7 +166,7 @@
         "StatsContainer"
         {
             "xpos"                                                  "0"
-            "ypos"                                                  "0"
+            "ypos"                                                  "0" //"34"
             "zpos"                                                  "50"
             "wide"                                                  "f0"
             "tall"                                                  "f0"
@@ -423,7 +423,7 @@
             "XPBar"
             {
                 "xpos"                                              "0"
-                "ypos"                                              "0"
+                "ypos"                                              "-34"
                 "wide"                                              "f0"
                 "tall"                                              "f0"
 
