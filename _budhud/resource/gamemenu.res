@@ -35,7 +35,7 @@
 
     "bh_budhudTitle"
     {
-        "label"                                                     "— budhud —"
+        "label"                                                     "— Team Fortress 2 —"
         "command"                                                   "engine con_enable 1;showconsole;clear;
                                                                     echo ======================================================;
                                                                     echo ~~~~~~~~~~~~~~~~~ budhud, by Whisker ~~~~~~~~~~~~~~~~~;

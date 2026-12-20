@@ -1015,7 +1015,7 @@
 
         "ControlName"                                               "CExImageButton"
         "fieldName"                                                 "bh_budhudTitleShadow"
-        "labelText"                                                 "— budhud —"
+        "labelText"                                                 "— Team Fortress 2 —"
         "font"                                                      "bh_Font26"
 
         "xpos"                                                      "-1"
